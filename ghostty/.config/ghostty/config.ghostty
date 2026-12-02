@@ -3,7 +3,7 @@ font-family = Maple Mono NF CN
 font-size = 14
 
 # color theme config
-theme = Catppuccin Mocha
+theme = Catppuccin Latte
 background-opacity = 0.88
 background-blur = 20
 window-padding-x = 12
